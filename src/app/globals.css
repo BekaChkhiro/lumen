@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+/* Lumen Design System - Understated Luxury */
+:root {
+  /* Primary - Warm, Calm */
+  --background: #FDFCFB;
+  --foreground: #1A1918;
+
+  /* Neutral Palette */
+  --muted: #F7F6F4;
+  --muted-foreground: #737069;
+  --border: #ECEAE6;
+
+  /* Subtle Accent - Warm Taupe instead of Gold */
+  --accent: #A69B8D;
+  --accent-light: #C4BCB0;
+
+  /* Typography */
+  --font-heading: var(--font-cormorant);
+  --font-body: var(--font-inter);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-light: var(--accent-light);
+  --font-heading: var(--font-cormorant);
+  --font-body: var(--font-inter);
+}
+
+/* Base Typography */
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-weight: 300;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: var(--foreground);
+}
+
+h1 {
+  font-size: clamp(2.75rem, 5vw, 4rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 2.75rem);
+}
+
+h3 {
+  font-size: clamp(1.25rem, 2.5vw, 1.5rem);
+}
+
+/* Links */
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.6;
+}
+
+/* Selection */
+::selection {
+  background: var(--accent-light);
+  color: var(--foreground);
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Focus Styles */
+*:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+}
+
+/* Remove default button styles */
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Form inputs base */
+input, textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
